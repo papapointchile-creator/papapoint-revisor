@@ -1,11 +1,7 @@
 {
   "dia": "2026-12-03",
-  "desde": "17:40:27",
+  "desde": "18:20:17",
   "maq": {
-    "M002": {
-      "online": true,
-      "alerta": null
-    },
     "M001": {
       "online": true,
       "alerta": null
@@ -13,6 +9,10 @@
     "M003": {
       "online": true,
       "alerta": null
+    },
+    "M002": {
+      "online": true,
+      "alerta": "27"
     }
   }
 }
